@@ -3,7 +3,7 @@
 // nombre, descripción, opciones, cantidad y "Agregar al pedido". Las sorpresas se agendan por WhatsApp.
 
 import { useReducir } from "@/lib/usar-reducir";
-import { IconoWhatsapp } from "@/components/icono-whatsapp";
+import { IconoWhatsapp } from "@/components/iconos/icono-whatsapp";
 import Image from "next/image";
 import { useState } from "react";
 import { motion } from "motion/react";
@@ -11,7 +11,7 @@ import { Minus, Plus, ShoppingBag, X } from "lucide-react";
 import { type Pieza } from "@/contenido/galeria";
 import { cop } from "@/contenido/menu";
 import { mensajeSorpresa, whatsapp } from "@/contenido/negocio";
-import { useCarrito } from "@/components/carrito";
+import { useCarrito } from "@/components/pedido/carrito";
 
 export function Ficha({ pieza, onCerrar, conFoto = false, className = "" }: { pieza: Pieza; onCerrar: () => void; conFoto?: boolean; className?: string }) {
   const reduce = useReducir();

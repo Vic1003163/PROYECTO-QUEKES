@@ -4,11 +4,11 @@
 // Con el mouse también se arrastran (2026-11-30); un arrastre no abre el "Agendar" que quede debajo.
 // Computador (2026-11-30, regla 2/3): el título y lo que incluye quedan fijos en el tercio izquierdo; las tarjetas en los otros dos.
 
-import { IconoWhatsapp } from "@/components/icono-whatsapp";
+import { IconoWhatsapp } from "@/components/iconos/icono-whatsapp";
 import Image from "next/image";
 import { useRef } from "react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { Entrada, retrasoLista } from "@/components/entrada";
+import { Entrada, retrasoLista } from "@/components/efectos/entrada";
 import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 import { TEXTOS } from "@/contenido/textos";
 import { MENU, cop, imgUrl } from "@/contenido/menu";

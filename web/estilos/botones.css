@@ -1,0 +1,47 @@
+/* Botones: pestañas de La carta, botón naranja principal y saltito del contador. */
+/* Neumorfismo de las pestañas de La carta: inactivas en relieve sobre el crema, la activa naranja y hundida
+   (texto chocolate sobre #ee6a24 = 4,65:1). Al tocar una inactiva, se hunde. */
+.neu-tab {
+  box-shadow: 4px 4px 8px var(--neu-oscura), -4px -4px 8px var(--neu-clara);
+  transition: box-shadow 150ms ease-out;
+}
+.neu-tab:active:not([aria-selected="true"]) {
+  box-shadow: inset 3px 3px 6px var(--neu-oscura), inset -3px -3px 6px var(--neu-clara);
+}
+.neu-tab[aria-selected="true"] {
+  box-shadow: none;
+}
+.neu-activa {
+  background: var(--naranja);
+  box-shadow: inset 3px 3px 6px var(--naranja-sombra), inset -3px -3px 6px var(--naranja-luz);
+}
+
+/* "Relieve naranja" (2026-12-01): el botón principal de toda la página. El relieve va dentro del botón
+   (brillo arriba a la izquierda, sombra abajo a la derecha), así se ve igual sobre crema o sobre oscuro;
+   la sombra de afuera cambia según el fondo. Al tocarlo se hunde. Texto crema sobre #bb4610 = 4,86:1. */
+.neu-boton {
+  background: var(--accion);
+  color: var(--crema);
+  box-shadow: inset 2px 2px 4px var(--accion-luz), inset -2px -2px 4px var(--accion-sombra), 4px 4px 10px var(--neu-oscura), -4px -4px 10px var(--neu-clara);
+  transition: box-shadow 200ms ease-out, transform 200ms ease-out; /* al soltar vuelve suave */
+}
+[data-fondo="oscuro"] .neu-boton {
+  box-shadow: inset 2px 2px 4px var(--accion-luz), inset -2px -2px 4px var(--accion-sombra), 0 6px 16px rgb(0 0 0 / 0.45);
+}
+.neu-boton:active:not([aria-disabled="true"]) {
+  box-shadow: inset 3px 3px 6px var(--accion-sombra), inset -3px -3px 6px var(--accion-luz);
+  transform: scale(0.98);
+  transition-duration: 80ms; /* al tocar se hunde casi al instante (Apple: respuesta en el toque, no al soltar) */
+}
+@media (prefers-reduced-motion: reduce) {
+  .neu-boton { transition: none; }
+}
+
+/* Saltito del contador del pedido al agregar algo: confirma en el mismo instante (barras.tsx). */
+.salto {
+  display: inline-block;
+  animation: salto 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes salto {
+  from { transform: scale(1.4); }
+}

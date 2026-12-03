@@ -1,7 +1,7 @@
 "use client";
 
 import { useReducir } from "@/lib/usar-reducir";
-import { IconoWhatsapp } from "@/components/icono-whatsapp";
+import { IconoWhatsapp } from "@/components/iconos/icono-whatsapp";
 import Image from "next/image";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
@@ -9,10 +9,10 @@ import { Check, Hand, Minus, Plus, ShoppingBag, X } from "lucide-react";
 import { Drawer, DrawerClose, DrawerContent, DrawerDescription, DrawerTitle } from "@/components/ui/drawer";
 import { ADICIONES, cop, GRUPOS_ADICIONES, imgUrl, MENU, OPCIONES_COQUETAS, precioAdicion, TAMANOS, type Producto, type Tamano } from "@/contenido/menu";
 import { mensajeSorpresa, whatsapp } from "@/contenido/negocio";
-import { useCarrito } from "@/components/carrito";
+import { useCarrito } from "@/components/pedido/carrito";
 import PolaroidLineCarousel from "@/components/ui/polaroid-line-carousel";
-import { TendederoVivo } from "@/components/tendedero-vivo";
-import { LluviaQuekes } from "@/components/lluvia-quekes";
+import { TendederoVivo } from "@/components/galeria/tendedero-vivo";
+import { LluviaQuekes } from "@/components/carta/lluvia-quekes";
 import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 
 // La carta. Firma: las pestañas son el mostrador naranja de listones del local.

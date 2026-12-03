@@ -6,7 +6,7 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import { Minus, Plus, Trash2, X } from "lucide-react";
 import { Drawer, DrawerClose, DrawerContent, DrawerDescription, DrawerTitle } from "@/components/ui/drawer";
-import { IconoWhatsapp } from "@/components/icono-whatsapp";
+import { IconoWhatsapp } from "@/components/iconos/icono-whatsapp";
 import { cop, MENU, precioAdicion, type Tamano } from "@/contenido/menu";
 import { GALERIA } from "@/contenido/galeria";
 import { mensajePedido, whatsapp } from "@/contenido/negocio";

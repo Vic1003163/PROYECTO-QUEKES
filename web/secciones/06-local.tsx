@@ -16,7 +16,7 @@ import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 import { useVideoConScroll } from "@/lib/video-con-scroll";
 import { TEXTOS } from "@/contenido/textos";
 import { Ubicacion } from "@/secciones/07-ubicacion";
-import { Entrada } from "@/components/entrada";
+import { Entrada } from "@/components/efectos/entrada";
 
 const T = TEXTOS.local;
 // Orden según lo que muestra el video: Afuera (terraza) → Adentro.
@@ -69,7 +69,7 @@ export function Local() {
     <video
       ref={video}
       src="/videos/local-celular.mp4"
-      poster="/videos/primero-local.jpg"
+      poster="/videos/cuadros/primero-local.jpg"
       muted
       playsInline
       preload="none"

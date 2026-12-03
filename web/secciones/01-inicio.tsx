@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { useReducir } from "@/lib/usar-reducir";
 import { Star } from "lucide-react";
 import { useVideoConScroll } from "@/lib/video-con-scroll";
-import { IconoWhatsapp } from "@/components/icono-whatsapp";
+import { IconoWhatsapp } from "@/components/iconos/icono-whatsapp";
 import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 import { TEXTOS } from "@/contenido/textos";
 import { MENSAJE_GENERAL, whatsapp } from "@/contenido/negocio";
@@ -46,19 +46,19 @@ export function Inicio() {
         <div className="absolute inset-y-0 left-0 w-full sm:left-[30vw]">
           {/* Primer cuadro siempre visible (aunque el video tarde o falle), elegido sin esperar al código. */}
           <picture>
-            <source media="(max-aspect-ratio: 1/1)" srcSet="/videos/primero-celular.jpg" />
-            <img src="/videos/primero-computador.jpg" alt="" aria-hidden className="absolute inset-0 size-full object-cover object-bottom sm:object-center" />
+            <source media="(max-aspect-ratio: 1/1)" srcSet="/videos/cuadros/primero-celular.jpg" />
+            <img src="/videos/cuadros/primero-computador.jpg" alt="" aria-hidden className="absolute inset-0 size-full object-cover object-bottom sm:object-center" />
           </picture>
           {celular !== null &&
             (reduce ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={`/videos/final-${sufijo}.jpg`} alt="Bowl de quekes con fresas, banano y chocolate" className="relative size-full object-cover object-bottom sm:object-center" />
+              <img src={`/videos/cuadros/final-${sufijo}.jpg`} alt="Bowl de quekes con fresas, banano y chocolate" className="relative size-full object-cover object-bottom sm:object-center" />
             ) : (
               <video
                 ref={video}
                 key={sufijo}
                 src={`/videos/inicio-${sufijo}.mp4`}
-                poster={`/videos/primero-${sufijo}.jpg`}
+                poster={`/videos/cuadros/primero-${sufijo}.jpg`}
                 muted
                 playsInline
                 preload="auto"

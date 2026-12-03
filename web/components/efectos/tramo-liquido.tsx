@@ -57,9 +57,9 @@ export function TramoLiquido({ children }: { children: ReactNode }) {
         <div className="sticky top-0 h-[calc(4rem+75vw+13rem)] overflow-hidden sm:h-svh">
           <div className="absolute inset-x-0 top-16 aspect-[4/3] [mask-image:linear-gradient(to_bottom,transparent,#000_12%,#000_88%,transparent)] sm:inset-0 sm:aspect-auto sm:[mask-image:none]">
             {reduce ? (
-              <Image src="/videos/final-mascotas.jpg" alt="" fill sizes="100vw" className="object-cover" />
+              <Image src="/videos/cuadros/final-mascotas.jpg" alt="" fill sizes="100vw" className="object-cover" />
             ) : (
-              <video ref={video} src="/videos/mascotas-liquido.mp4" poster="/videos/primero-mascotas.jpg" muted playsInline preload="none" className="size-full object-cover" />
+              <video ref={video} src="/videos/mascotas-liquido.mp4" poster="/videos/cuadros/primero-mascotas.jpg" muted playsInline preload="none" className="size-full object-cover" />
             )}
           </div>
           {!reduce && <motion.div className="absolute inset-0" style={{ backgroundColor: FONDO_LIQUIDO, opacity: tenue }} />}

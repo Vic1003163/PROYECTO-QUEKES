@@ -45,12 +45,12 @@ export function LluviaQuekes({ children }: { children: ReactNode }) {
     <div className="lg:grid lg:grid-cols-[2fr_1fr] lg:items-start lg:gap-10">
       <div className="relative mb-5 aspect-video overflow-hidden rounded-[28px] bg-crema lg:mb-0">
         {reduce ? (
-          <Image src="/videos/final-lluvia.jpg" alt="El bowl del Ármalo: crema de la casa con siete quekes encima" fill sizes="(max-width: 1024px) 92vw, 760px" className="object-cover" />
+          <Image src="/videos/cuadros/final-lluvia.jpg" alt="El bowl del Ármalo: crema de la casa con siete quekes encima" fill sizes="(max-width: 1024px) 92vw, 760px" className="object-cover" />
         ) : (
           <video
             ref={video}
             src="/videos/lluvia-quekes.mp4"
-            poster="/videos/primero-lluvia.jpg"
+            poster="/videos/cuadros/primero-lluvia.jpg"
             muted
             playsInline
             preload="none"

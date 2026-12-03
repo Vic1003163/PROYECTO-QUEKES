@@ -5,7 +5,7 @@
 
 import { useState } from "react";
 import { MapPin } from "lucide-react";
-import { Entrada, retrasoLista } from "@/components/entrada";
+import { Entrada, retrasoLista } from "@/components/efectos/entrada";
 import { TEXTOS } from "@/contenido/textos";
 import { NEGOCIO } from "@/contenido/negocio";
 

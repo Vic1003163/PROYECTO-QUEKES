@@ -14,7 +14,7 @@ import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 import { GALERIA } from "@/contenido/galeria";
 import { cop } from "@/contenido/menu";
 import { Ficha } from "@/components/galeria/ficha";
-import { TendederoVivo } from "@/components/tendedero-vivo";
+import { TendederoVivo } from "@/components/galeria/tendedero-vivo";
 
 const piezas = GALERIA.piezas;
 const desde = (i: number) => cop(Math.min(...piezas[i].opciones.map((o) => o.precio)));

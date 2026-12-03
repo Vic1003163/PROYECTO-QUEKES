@@ -3,8 +3,8 @@
 // Computador (2026-11-30): el texto en el tercio izquierdo y el 4,9 grande en el punto de fuerza derecho.
 
 import { Star } from "lucide-react";
-import { IconoInstagram } from "@/components/icono-instagram";
-import { Entrada } from "@/components/entrada";
+import { IconoInstagram } from "@/components/iconos/icono-instagram";
+import { Entrada } from "@/components/efectos/entrada";
 import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 import { TEXTOS } from "@/contenido/textos";
 import { NEGOCIO, PENDIENTE } from "@/contenido/negocio";

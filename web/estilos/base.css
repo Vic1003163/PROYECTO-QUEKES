@@ -1,0 +1,67 @@
+/* Base: reglas generales, tamaño de los títulos y textos sin palabras sueltas. */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+    scrollbar-color: var(--chocolate-suave) var(--crema);
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%; /* el iPhone no agranda las letras al girarlo */
+  }
+  /* Sin la espera de 300 ms del doble toque: el toque responde al instante. */
+  a,
+  button,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+  /* Mantener el dedo en un botón no selecciona su texto (los textos normales sí se pueden copiar). */
+  button,
+  [role="button"] {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  ::selection {
+    background: var(--menta);
+    color: var(--chocolate);
+  }
+  :focus-visible {
+    outline: 3px solid var(--accion);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Con la ficha de la galería abierta, las barras fijas no tapan el botón de pedir (fuera de @layer para ganarle a "flex"). */
+html[data-ficha] #barra-pedido,
+html[data-ficha] #barra-superior {
+  display: none;
+}
+
+/* ── Pulido de coherencia (2026-11-28) ── */
+/* Un solo tamaño para todos los títulos de sección. */
+.titulo-seccion {
+  font-family: var(--font-bagel);
+  font-size: clamp(2.5rem, 5.4vw, 4.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em; /* el texto grande se lee mejor un poco más junto (Apple) */
+}
+/* Sin palabras sueltas al final de títulos y párrafos. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p,
+li,
+dd {
+  text-wrap: pretty;
+}

@@ -1,8 +1,8 @@
 // Sección 10 · Footer (plan 4b, 2026-11-29): primero el tagline del mural en grande con barrido, la mascota y
 // "Pedir por WhatsApp", centrados a propósito: es el único centro de la página (regla 5, 2026-11-30); abajo y en pequeño, contacto, horario y aviso de privacidad (lo [PENDIENTE] incluido).
 
-import { IconoInstagram } from "@/components/icono-instagram";
-import { IconoWhatsapp } from "@/components/icono-whatsapp";
+import { IconoInstagram } from "@/components/iconos/icono-instagram";
+import { IconoWhatsapp } from "@/components/iconos/icono-whatsapp";
 import Image from "next/image";
 import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 import { TEXTOS } from "@/contenido/textos";

@@ -1,0 +1,21 @@
+/* Accesibilidad: reducir transparencia, más contraste y reducir movimiento. */
+/* Preferencias del sistema (Apple): sin transparencias, las barras son sólidas; con más contraste,
+   las pestañas neumórficas llevan un borde definido (su relieve solo no se distingue bien). */
+@media (prefers-reduced-transparency: reduce) {
+  #barra-superior:not([data-fondo="oscuro"]) {
+    background: var(--crema);
+    backdrop-filter: none;
+  }
+}
+@media (prefers-contrast: more) {
+  .neu-tab {
+    outline: 2px solid var(--chocolate);
+    outline-offset: -2px;
+  }
+  .neu-boton {
+    outline: 2px solid var(--chocolate);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .salto { animation: none; }
+}

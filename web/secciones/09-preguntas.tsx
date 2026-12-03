@@ -1,11 +1,11 @@
 // Sección 9 · Preguntas frecuentes. Las respuestas que el cliente no ha confirmado salen como [PENDIENTE].
 // Computador (2026-11-30, regla 2/3): título y botón fijos en el tercio izquierdo, preguntas en los otros dos.
 
-import { Entrada } from "@/components/entrada";
+import { Entrada } from "@/components/efectos/entrada";
 import { DiaTextReveal } from "@/components/ui/dia-text-reveal";
 import { TEXTOS } from "@/contenido/textos";
 import { MENSAJE_GENERAL, whatsapp } from "@/contenido/negocio";
-import { IconoWhatsapp } from "@/components/icono-whatsapp";
+import { IconoWhatsapp } from "@/components/iconos/icono-whatsapp";
 
 const T = TEXTOS.preguntas;
 

@@ -1,0 +1,70 @@
+/* Tendedero de polaroids: letras, revelado de la foto e inclinación 3D. */
+/* Textos del tendedero de polaroids más grandes (el componente trae 13px, poco legible en el celular). */
+.pl-root .pl-title {
+  font-size: clamp(22px, 2.4cqw, 30px);
+}
+.pl-root .pl-sub {
+  font-size: 15px;
+  white-space: normal;
+}
+/* La barra crece hacia arriba: una descripción larga tapaba la polaroid. Máximo 3 líneas; la completa está en la ficha. */
+.pl-root .pl-cap > .pl-sub {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.pl-root .pl-note {
+  font-size: 17px;
+}
+
+/* "Los más pedidos": la polaroid del centro se revela como una foto instantánea (blanca y lechosa → color). */
+@keyframes revelar {
+  0% {
+    filter: brightness(1.6) saturate(0) contrast(0.5) blur(1.5px);
+  }
+  45% {
+    filter: brightness(1.25) saturate(0.45) contrast(0.8) blur(0.4px);
+  }
+  100% {
+    filter: none;
+  }
+}
+.revelar .pl-card[data-on="1"] .pl-shot img {
+  animation: revelar 1.6s cubic-bezier(0.3, 0.7, 0.2, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .revelar .pl-card .pl-shot img {
+    animation: none;
+  }
+}
+/* 03 · profundidad (2026-11-29): la polaroid del medio se inclina según --rx/--ry, que escribe secciones/03-mas-pedidos.tsx. */
+@media (prefers-reduced-motion: no-preference) {
+  .inclinable .pl-card[data-on="1"] .pl-print {
+    transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease;
+  }
+}
+
+/* El tendedero habla con las letras de la marca: Bagel en el nombre, Caveat (la del mural) en el borde de la foto, Fredoka en lo demás. */
+.pl-root {
+  font-family: var(--font-fredoka);
+}
+.pl-root .pl-title {
+  font-family: var(--font-bagel);
+  font-weight: 400;
+}
+.pl-root .pl-note {
+  font-family: var(--font-caveat);
+  font-style: normal;
+  font-size: 21px;
+}
+/* Descripción y contador: del color de letra de cada tendedero (`ink`), para que se lean sobre oscuro (03) y sobre claro (carta). */
+.pl-root .pl-sub,
+.pl-root .pl-count {
+  font-family: var(--font-fredoka);
+  color: color-mix(in srgb, var(--pl-ink) 80%, transparent);
+}
+.pl-root .pl-count b {
+  color: var(--pl-ink);
+}

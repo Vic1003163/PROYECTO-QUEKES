@@ -2,14 +2,14 @@
 // Barras fijas: arriba el logo y "Pedir"; abajo, solo en celular, el botón grande de WhatsApp.
 // Con productos en el carrito, "Pedir" y la barra de abajo pasan a "Ver pedido (n) · $total" y abren el carrito.
 
-import { IconoInstagram } from "@/components/icono-instagram";
-import { IconoWhatsapp } from "@/components/icono-whatsapp";
+import { IconoInstagram } from "@/components/iconos/icono-instagram";
+import { IconoWhatsapp } from "@/components/iconos/icono-whatsapp";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { ShoppingBag } from "lucide-react";
 import { TEXTOS } from "@/contenido/textos";
 import { cop } from "@/contenido/menu";
-import { useCarrito } from "@/components/carrito";
+import { useCarrito } from "@/components/pedido/carrito";
 import { MENSAJE_GENERAL, NEGOCIO, whatsapp } from "@/contenido/negocio";
 
 export function BarraSuperior() {

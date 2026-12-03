@@ -1,9 +1,9 @@
 // La página: solo el ORDEN de las secciones del boceto aprobado (2026-11-26). Desde el 2026-11-30 son 9: "Local" y "Ubicación" van juntas.
 // Cada sección vive en secciones/; los textos y datos en contenido/.
 
-import { BarraPedido, BarraSuperior } from "@/components/barras";
-import { CarritoProvider } from "@/components/carrito";
-import { TramoLiquido } from "@/components/tramo-liquido";
+import { BarraPedido, BarraSuperior } from "@/components/pedido/barras";
+import { CarritoProvider } from "@/components/pedido/carrito";
+import { TramoLiquido } from "@/components/efectos/tramo-liquido";
 import { Inicio } from "@/secciones/01-inicio";
 import { QueEs } from "@/secciones/02-que-es";
 import { MasPedidos } from "@/secciones/03-mas-pedidos";

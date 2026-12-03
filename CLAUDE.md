@@ -6,12 +6,12 @@ Mapa de archivos: `.docs/MAPA.md`. Web de QUEKES (mini pancakes en bowl en Popay
 - Los colores del local y de la marca, tal como están en `.docs/marca/MARCA-QUEKES.md`.
 - El logo, el isotipo de la Q mordida y la mascota. Se usan tal cual: no se redibujan, no se recolorean y no se deforman.
 - El tagline del mural: "Panquekes que despiertan sonrisas."
-- Las recetas, los productos y los precios del catálogo. La fuente es la carta de OlaClick (`.docs/negocio/ANALISIS-QUEKES.md` §4 y `referencias/olaclick/`).
+- Las recetas, los productos y los precios del catálogo. La fuente es la carta de OlaClick (`.docs/negocio/ANALISIS-QUEKES.md` §4 y `recursos/referencias/olaclick/`).
 - Los datos del negocio que siguen sin confirmar: horarios, domicilio, pagos, reseñas e historia. No se rellenan nunca. Se marcan como `[PENDIENTE]` y se le preguntan al usuario.
 
 ## Lo que NO se inventa (imágenes, prompts y textos)
 - **Solo se describe lo que se ve en las fotos reales.** No se agregan ingredientes, recipientes, accesorios, decoraciones, cantidades ni medidas que no estén en una foto o en la descripción oficial del producto.
-- **Antes de escribir sobre un producto, se revisan TODAS sus tomas.** En `referencias/olaclick/` cada producto tiene varias fotos: versión personal, grande y la adición suelta (por ejemplo `tradicional-personal`, `tradicional-grande`, `ad-helado`). La base sin toppings es `armalo-personal` o `armalo-grande`. Si falta una toma, se descarga de OlaClick antes de escribir: la carta está en `https://quekes.ola.click/products` y las imágenes en `assets.olaclick.app/companies/products/images/800/<uuid>.webp`.
+- **Antes de escribir sobre un producto, se revisan TODAS sus tomas.** En `recursos/referencias/olaclick/` cada producto tiene varias fotos: versión personal, grande y la adición suelta (por ejemplo `tradicional-personal`, `tradicional-grande`, `ad-helado`). La base sin toppings es `armalo-personal` o `armalo-grande`. Si falta una toma, se descarga de OlaClick antes de escribir: la carta está en `https://quekes.ola.click/products` y las imágenes en `assets.olaclick.app/companies/products/images/800/<uuid>.webp`.
 - **Detalles ya comprobados en las fotos:**
   - Los quekes son mini pancakes **abombados, tipo poffertjes**, no discos planos.
   - La **crema de la casa** es la base del bowl y llega más o menos hasta la mitad. Nunca va cerca del borde. Los quekes y la fruta van encima.
@@ -37,9 +37,9 @@ Mapa de archivos: `.docs/MAPA.md`. Web de QUEKES (mini pancakes en bowl en Popay
 
 ## Cómo se construye la web
 - **El boceto aprobado (2026-11-26) manda:** secciones en este orden: inicio con video, qué es un queke, más pedidos, menú, sorpresas, local (con la ubicación dentro desde el 2026-11-30), reseñas, preguntas y footer. En el celular, una barra fija abajo con "Ver pedido → WhatsApp". Cualquier cambio de estructura se le pregunta antes al usuario.
-- **Material visual:** solo lo que está en `imagenes-ia/entregas/` (detalle en `.docs/HANDOFF.md`). V1-M en computador y V2 en celular en la portada; V3 (recorrido al local) solo en celular; todos sin audio y avanzando con el scroll.
+- **Material visual:** solo lo que está en `recursos/imagenes-ia/entregas/` (detalle en `.docs/HANDOFF.md`). V1-M en computador y V2 en celular en la portada; V3 (recorrido al local) solo en celular; todos sin audio y avanzando con el scroll.
 - **Animaciones:** las de `.docs/marca/MARCA-QUEKES.md` §2. El inicio usa solo el video. Máximo un efecto pesado por pantalla, y todo respeta "reducir movimiento". Los momentos "wow" vigentes (2026-11-30) son: portada, video de las mascotas que se vuelven líquido (fijo detrás de la 02 y la 03), lluvia de quekes y video del local (solo celular). La fresa que revienta se quitó. Están en `.docs/HANDOFF.md` §4b. No se agregan más sin preguntar.
 - **Estilo vigente (2026-11-28):** "galería Apple" con colores QUEKES. Solo 3 letras de la marca (Bagel, Fredoka, Caveat), títulos con `.titulo-seccion` y barrido `DiaTextReveal`, lo que acompaña al título entra con `components/entrada.tsx`, sin etiquetas pequeñas encima de los títulos, tarjetas de 28 px sin sombra. Los cambios de diseño se proponen primero y se hacen solo con aprobación. Desde el 2026-11-30 la composición sigue 5 reglas: asimetría activa, puntos de fuerza (tercios), aire hacia donde mira el sujeto, jerarquía 2/3 imagen y 1/3 texto, y centrado solo a propósito (el footer).
 - **Datos sin confirmar** (horario, domicilio, pagos, reseñas, historia): se muestran como `[PENDIENTE]` y nunca se inventan.
-- **Antes de escribir código:** se le muestra al usuario la estructura de carpetas y se le pregunta si se parte de `web-anterior/` o de cero. `web-anterior/` no se modifica.
+- **Antes de escribir código:** se le muestra al usuario la estructura de carpetas y se le pregunta si se parte de `archivo/web-anterior/` o de cero. `archivo/web-anterior/` no se modifica.
 - **Al terminar cada parte:** se prueba en el navegador, en computador y en celular, y se actualizan `.docs/MAPA.md` y `.docs/HANDOFF.md`.

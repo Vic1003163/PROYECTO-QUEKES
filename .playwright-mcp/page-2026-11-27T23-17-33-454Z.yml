@@ -1,0 +1,335 @@
+- generic [active] [ref=f2e1]:
+  - status "Cargando 100%" [ref=f2e2]:
+    - generic [ref=f2e6]: "100"
+    - button "[ Saltar ]" [ref=f2e7]
+    - generic [ref=f2e8]: Quekes · Popayán
+  - banner [ref=f2e12]:
+    - link "QUEKES, volver al inicio" [ref=f2e13] [cursor=pointer]:
+      - /url: "#"
+      - img "QUEKES" [ref=f2e14]
+    - navigation [ref=f2e15]:
+      - link "Menú" [ref=f2e16] [cursor=pointer]:
+        - /url: "#menu"
+      - link "Sorpresas" [ref=f2e17] [cursor=pointer]:
+        - /url: "#sorpresas"
+      - link "Ubicación" [ref=f2e18] [cursor=pointer]:
+        - /url: "#ubicacion"
+      - link "Pedir" [ref=f2e19] [cursor=pointer]:
+        - /url: https://wa.me/573229032759?text=Hola%2C%20QUEKES.%20Quiero%20hacer%20un%20pedido%3A%0A%0ANombre%3A%0A%C2%BFRecojo%20en%20el%20local%20o%20es%20domicilio%3F%0A%C2%BFPara%20cu%C3%A1ndo%3F
+  - main [ref=f2e20]:
+    - region "Mini pancakes. Gran antojo." [ref=f2e21]:
+      - generic [ref=f2e22]:
+        - 'generic "Video: los toppings caen sobre un bowl de quekes" [ref=f2e24]'
+        - generic [ref=f2e27]:
+          - link "4,9 ★ en Google" [ref=f2e28] [cursor=pointer]:
+            - /url: "#resenas"
+          - heading "Mini pancakes. Gran antojo." [level=1] [ref=f2e31]
+          - paragraph [ref=f2e32]: En bowl, en Popayán.
+          - paragraph [ref=f2e33]: Mini pancakes esponjosos con crema de la casa, fruta y chocolate. Para ti, para compartir o para sorprender a alguien.
+          - generic [ref=f2e34]:
+            - link "Pedir por WhatsApp" [ref=f2e35] [cursor=pointer]:
+              - /url: https://wa.me/573229032759?text=Hola%2C%20QUEKES.%20Quiero%20hacer%20un%20pedido%3A%0A%0ANombre%3A%0A%C2%BFRecojo%20en%20el%20local%20o%20es%20domicilio%3F%0A%C2%BFPara%20cu%C3%A1ndo%3F
+              - generic [aria-hidden]:
+                - generic: Pedir por WhatsApp
+            - link "Ver menú" [ref=f2e37] [cursor=pointer]:
+              - /url: "#menu"
+        - paragraph [aria-hidden] [ref=f2e38]: ↓ Baja para ver caer los toppings
+    - region "¿qué es un queke?" [ref=f2e39]:
+      - generic [ref=f2e40]:
+        - generic [ref=f2e41]:
+          - paragraph [ref=f2e42]: ¿qué es un queke?
+          - 'img "Primer plano de quekes: mini pancakes abombados y dorados" [ref=f2e43]'
+        - generic [ref=f2e46]:
+          - generic [ref=f2e47]:
+            - generic [ref=f2e48]: Un
+            - text: Un
+          - generic [ref=f2e49]:
+            - generic [ref=f2e50]: queke
+            - text: queke
+          - generic [ref=f2e51]:
+            - generic [ref=f2e52]: es
+            - text: es
+          - generic [ref=f2e53]:
+            - generic [ref=f2e54]: un
+            - text: un
+          - generic [ref=f2e55]:
+            - generic [ref=f2e56]: mini
+            - text: mini
+          - generic [ref=f2e57]:
+            - generic [ref=f2e58]: pancake.
+            - text: pancake.
+          - generic [ref=f2e59]:
+            - generic [ref=f2e60]: Aquí
+            - text: Aquí
+          - generic [ref=f2e61]:
+            - generic [ref=f2e62]: lo
+            - text: lo
+          - generic [ref=f2e63]:
+            - generic [ref=f2e64]: comes
+            - text: comes
+          - generic [ref=f2e65]:
+            - generic [ref=f2e66]: en
+            - text: en
+          - generic [ref=f2e67]:
+            - generic [ref=f2e68]: bowl,
+            - text: bowl,
+          - generic [ref=f2e69]:
+            - generic [ref=f2e70]: sobre
+            - text: sobre
+          - generic [ref=f2e71]:
+            - generic [ref=f2e72]: crema
+            - text: crema
+          - generic [ref=f2e73]:
+            - generic [ref=f2e74]: de
+            - text: de
+          - generic [ref=f2e75]:
+            - generic [ref=f2e76]: la
+            - text: la
+          - generic [ref=f2e77]:
+            - generic [ref=f2e78]: casa,
+            - text: casa,
+          - generic [ref=f2e79]:
+            - generic [ref=f2e80]: con
+            - text: con
+          - generic [ref=f2e81]:
+            - generic [ref=f2e82]: fruta
+            - text: fruta
+          - generic [ref=f2e83]:
+            - generic [ref=f2e84]: "y"
+            - text: "y"
+          - generic [ref=f2e85]:
+            - generic [ref=f2e86]: chocolate.
+            - text: chocolate.
+    - region "Los más pedidos" [ref=f2e87]:
+      - generic [ref=f2e88]:
+        - list [ref=f2e90]:
+          - listitem [ref=f2e91]:
+            - button "Ver Queke Cream" [ref=f2e92]
+          - listitem [ref=f2e93]:
+            - button "Ver Queke Krispy" [ref=f2e94]
+          - listitem [ref=f2e95]:
+            - button "Ver Queke Frutal" [ref=f2e96]
+          - listitem [ref=f2e97]:
+            - button "Ver Fresas Coquetas" [ref=f2e98]
+          - listitem [ref=f2e99]:
+            - button "Ver Desayuno Sorpresa" [ref=f2e100]
+        - generic:
+          - generic:
+            - button "Pieza anterior" [ref=f2e101]
+            - button "Pieza siguiente" [ref=f2e104]
+          - generic:
+            - generic:
+              - paragraph: Estás pasando por
+              - generic:
+                - heading "Los más pedidos" [level=2]
+                - link "Ver toda la carta →" [ref=f2e107] [cursor=pointer]:
+                  - /url: "#menu"
+            - generic:
+              - paragraph: Haz scroll o arrastra para recorrerToca una pieza para verla de cerca
+              - radiogroup "Cómo ver los productos" [ref=f2e108]:
+                - radio "Galería" [checked] [ref=f2e109]
+                - radio "Lista" [ref=f2e110]
+        - generic [aria-hidden]: Ver producto
+    - region "La carta" [ref=f2e111]:
+      - generic [ref=f2e112]:
+        - paragraph [ref=f2e113]: elige, arma y pide
+        - heading "La carta" [level=2] [ref=f2e114]
+      - navigation "Categorías de la carta" [ref=f2e115]:
+        - tablist [ref=f2e116]:
+          - tab "Quekes" [selected] [ref=f2e117]
+          - tab "Fresas" [ref=f2e119]
+          - tab "Sorpresas" [ref=f2e120]
+          - tab "Crepes y Ármalo" [ref=f2e121]
+          - tab "Bebidas" [ref=f2e122]
+          - tab "Adiciones" [ref=f2e123]
+      - tabpanel "Quekes" [ref=f2e124]:
+        - generic [ref=f2e125]:
+          - generic [ref=f2e126]:
+            - paragraph [ref=f2e127]: Personal · 7 quekes · 26 oz
+            - radiogroup "Tamaño de los quekes" [ref=f2e128]:
+              - radio "Personal" [checked] [ref=f2e129]
+              - radio "Para compartir" [ref=f2e131]
+          - list [ref=f2e132]:
+            - listitem [ref=f2e133]:
+              - 'button "Queke Tradicional $ 19.900 Tradicional El clásico: crema de la casa, fresa, banano y chocolate de avellanas." [ref=f2e134]':
+                - generic [ref=f2e135]:
+                  - img "Queke Tradicional" [ref=f2e136]
+                  - generic [ref=f2e137]: $ 19.900
+                - heading "Tradicional" [level=3] [ref=f2e140]
+                - paragraph [ref=f2e141]: "El clásico: crema de la casa, fresa, banano y chocolate de avellanas."
+            - listitem [ref=f2e142]:
+              - button "Queke Frutal $ 22.000 Frutal Crema, fresa, banano, mango y kiwi, con chocolate de avellanas." [ref=f2e143]:
+                - generic [ref=f2e144]:
+                  - img "Queke Frutal" [ref=f2e145]
+                  - generic [ref=f2e146]: $ 22.000
+                - heading "Frutal" [level=3] [ref=f2e149]
+                - paragraph [ref=f2e150]: Crema, fresa, banano, mango y kiwi, con chocolate de avellanas.
+            - listitem [ref=f2e151]:
+              - button "Queke Cream $ 23.000 Cream Crema, fresa y banano con helado, Oreo y salsa de chocolate." [ref=f2e152]:
+                - generic [ref=f2e153]:
+                  - img "Queke Cream" [ref=f2e154]
+                  - generic [ref=f2e155]: $ 23.000
+                - heading "Cream" [level=3] [ref=f2e158]
+                - paragraph [ref=f2e159]: Crema, fresa y banano con helado, Oreo y salsa de chocolate.
+            - listitem [ref=f2e160]:
+              - button "Queke Krispy $ 24.900 Krispy Crema, fresa y durazno con masmelo derretido y Choco Krispis bañados en chocolate." [ref=f2e161]:
+                - generic [ref=f2e162]:
+                  - img "Queke Krispy" [ref=f2e163]
+                  - generic [ref=f2e164]: $ 24.900
+                - heading "Krispy" [level=3] [ref=f2e167]
+                - paragraph [ref=f2e168]: Crema, fresa y durazno con masmelo derretido y Choco Krispis bañados en chocolate.
+            - listitem [ref=f2e169]:
+              - button "Queke Fit $ 26.500 Fit Yogurt griego, fresa, banano, granola, arándanos y almendras. La opción liviana." [ref=f2e170]:
+                - generic [ref=f2e171]:
+                  - img "Queke Fit" [ref=f2e172]
+                  - generic [ref=f2e173]: $ 26.500
+                - heading "Fit" [level=3] [ref=f2e176]
+                - paragraph [ref=f2e177]: Yogurt griego, fresa, banano, granola, arándanos y almendras. La opción liviana.
+            - listitem [ref=f2e178]:
+              - 'button "Queke Salado $ 18.900 Salado Para los que no quieren dulce: huevos, ranchera, queso y un toque de sirope." [ref=f2e179]':
+                - generic [ref=f2e180]:
+                  - img "Queke Salado" [ref=f2e181]
+                  - generic [ref=f2e182]: $ 18.900
+                - heading "Salado" [level=3] [ref=f2e185]
+                - paragraph [ref=f2e186]: "Para los que no quieren dulce: huevos, ranchera, queso y un toque de sirope."
+    - region "Sorprende a alguien con un desayuno que llega con globo" [ref=f2e187]:
+      - generic [ref=f2e188]:
+        - paragraph [ref=f2e189]: regalos
+        - heading "Sorprende a alguien con un desayuno que llega con globo" [level=2] [ref=f2e190]
+        - paragraph [ref=f2e191]: Hay días que merecen más que un mensaje. Un cumpleaños, un aniversario o un "gracias" sin motivo. Nosotros armamos el detalle y tú pones el nombre. Cada desayuno incluye jugo de naranja, bolsita, globo con helio y una tarjeta especial.
+      - list [ref=f2e194]:
+        - listitem [ref=f2e195]:
+          - generic [ref=f2e197]:
+            - img "Desayuno sorpresa de QUEKES" [ref=f2e198]
+            - paragraph [ref=f2e199]: así llega
+        - listitem [ref=f2e200]:
+          - link [ref=f2e202] [cursor=pointer]:
+            - /url: https://wa.me/573229032759?text=Hola%2C%20QUEKES.%20Quiero%20agendar%20una%20sorpresa%3A%0AOpci%C3%B3n%3A%20Desayuno%20Sorpresa%201%20%E2%80%94%20%24%2032.500%0AFecha%3A%20%C2%B7%20Hora%20de%20entrega%3A%0APara%3A%20%C2%B7%20Direcci%C3%B3n%3A%0AMensaje%20para%20la%20tarjeta%3A%0AMi%20nombre%3A
+            - img "Desayuno Sorpresa 1" [ref=f2e203]
+            - paragraph [ref=f2e204]: Desayuno Sorpresa 1
+            - paragraph [ref=f2e205]: $ 32.500
+        - listitem [ref=f2e206]:
+          - link [ref=f2e208] [cursor=pointer]:
+            - /url: https://wa.me/573229032759?text=Hola%2C%20QUEKES.%20Quiero%20agendar%20una%20sorpresa%3A%0AOpci%C3%B3n%3A%20Desayuno%20Sorpresa%202%20%E2%80%94%20%24%2034.500%0AFecha%3A%20%C2%B7%20Hora%20de%20entrega%3A%0APara%3A%20%C2%B7%20Direcci%C3%B3n%3A%0AMensaje%20para%20la%20tarjeta%3A%0AMi%20nombre%3A
+            - img "Desayuno Sorpresa 2" [ref=f2e209]
+            - paragraph [ref=f2e210]: Desayuno Sorpresa 2
+            - paragraph [ref=f2e211]: $ 34.500
+        - listitem [ref=f2e212]:
+          - link [ref=f2e214] [cursor=pointer]:
+            - /url: https://wa.me/573229032759?text=Hola%2C%20QUEKES.%20Quiero%20agendar%20una%20sorpresa%3A%0AOpci%C3%B3n%3A%20Desayuno%20Sorpresa%203%20%E2%80%94%20%24%2057.000%0AFecha%3A%20%C2%B7%20Hora%20de%20entrega%3A%0APara%3A%20%C2%B7%20Direcci%C3%B3n%3A%0AMensaje%20para%20la%20tarjeta%3A%0AMi%20nombre%3A
+            - img "Desayuno Sorpresa 3" [ref=f2e215]
+            - paragraph [ref=f2e216]: Desayuno Sorpresa 3
+            - paragraph [ref=f2e217]: $ 57.000
+        - listitem [ref=f2e218]:
+          - link [ref=f2e220] [cursor=pointer]:
+            - /url: https://wa.me/573229032759?text=Hola%2C%20QUEKES.%20Quiero%20agendar%20una%20sorpresa%3A%0AOpci%C3%B3n%3A%20Cajita%20Especial%20%E2%80%94%20%24%2035.000%0AFecha%3A%20%C2%B7%20Hora%20de%20entrega%3A%0APara%3A%20%C2%B7%20Direcci%C3%B3n%3A%0AMensaje%20para%20la%20tarjeta%3A%0AMi%20nombre%3A
+            - img "Cajita Especial" [ref=f2e221]
+            - paragraph [ref=f2e222]: Cajita Especial
+            - paragraph [ref=f2e223]: $ 35.000
+      - generic [ref=f2e224]:
+        - link "Agenda tu sorpresa" [ref=f2e225] [cursor=pointer]:
+          - /url: https://wa.me/573229032759?text=Hola%2C%20QUEKES.%20Quiero%20agendar%20una%20sorpresa%3A%0AOpci%C3%B3n%3A%20%0AFecha%3A%20%C2%B7%20Hora%20de%20entrega%3A%0APara%3A%20%C2%B7%20Direcci%C3%B3n%3A%0AMensaje%20para%20la%20tarjeta%3A%0AMi%20nombre%3A
+        - paragraph [ref=f2e226]: Dinos la fecha, la hora y a quién va dirigida, y nosotros nos encargamos.
+    - region "Una casona blanca con sombrillas naranjas" [ref=f2e227]:
+      - 'img "Fachada de QUEKES: casona blanca con sombrillas naranjas" [ref=f2e229]'
+      - generic [ref=f2e232]:
+        - paragraph [ref=f2e233]: ven al local
+        - heading "Una casona blanca con sombrillas naranjas" [level=2] [ref=f2e234]
+        - list [ref=f2e235]:
+          - listitem [ref=f2e236]:
+            - paragraph [ref=f2e237]: Dónde
+            - paragraph [ref=f2e238]: "Cra. 9 #18 Norte-327, Popayán, Cauca"
+          - listitem [ref=f2e239]:
+            - paragraph [ref=f2e240]: Horario
+            - paragraph [ref=f2e241]: "[PENDIENTE]"
+          - listitem [ref=f2e242]:
+            - paragraph [ref=f2e243]: Adentro
+            - paragraph [ref=f2e244]: Paredes blancas con mural, mostrador naranja y lámparas de campana.
+          - listitem [ref=f2e245]:
+            - paragraph [ref=f2e246]: Afuera
+            - paragraph [ref=f2e247]: Mesas y sombrillas naranjas frente a la casona.
+    - region "Estamos en el norte de Popayán" [ref=f2e248]:
+      - generic [ref=f2e249]:
+        - generic [ref=f2e250]:
+          - paragraph [ref=f2e251]: cómo llegar
+          - heading "Estamos en el norte de Popayán" [level=2] [ref=f2e252]
+          - generic [ref=f2e253]:
+            - generic [ref=f2e254]:
+              - term [ref=f2e255]: Dirección
+              - definition [ref=f2e256]: "Cra. 9 #18 Norte-327, Popayán, Cauca"
+            - generic [ref=f2e257]:
+              - term [ref=f2e258]: Cómo encontrarnos
+              - definition [ref=f2e259]: "[PENDIENTE]"
+            - generic [ref=f2e260]:
+              - term [ref=f2e261]: Horario
+              - definition [ref=f2e262]: "[PENDIENTE]"
+          - link "Cómo llegar" [ref=f2e263] [cursor=pointer]:
+            - /url: https://www.google.com/maps/dir/?api=1&destination=QUEKES%2C+Cra.+9+%2318+Norte-327%2C+Popay%C3%A1n%2C+Cauca
+        - iframe [ref=f2e264]
+    - region "4,9 ★ en Google. Lo dicen quienes ya pidieron." [ref=f2e265]:
+      - generic [ref=f2e266]:
+        - paragraph [ref=f2e267]: reseñas
+        - heading "4,9 ★ en Google. Lo dicen quienes ya pidieron." [level=2] [ref=f2e268]
+        - list [ref=f2e269]:
+          - listitem [ref=f2e270]:
+            - paragraph [aria-hidden] [ref=f2e271]: ★★★★★
+            - paragraph [ref=f2e272]: "[PENDIENTE] reseña real de Google"
+          - listitem [ref=f2e273]:
+            - paragraph [aria-hidden] [ref=f2e274]: ★★★★★
+            - paragraph [ref=f2e275]: "[PENDIENTE] reseña real de Google"
+          - listitem [ref=f2e276]:
+            - paragraph [aria-hidden] [ref=f2e277]: ★★★★★
+            - paragraph [ref=f2e278]: "[PENDIENTE] reseña real de Google"
+        - generic [ref=f2e279]:
+          - link "Ver todas las reseñas en Google" [ref=f2e280] [cursor=pointer]:
+            - /url: https://search.google.com/local/reviews?placeid=ChIJMeXRPAADMI4Rc47iASAnvlg
+          - link "Instagram @quekes_" [ref=f2e281] [cursor=pointer]:
+            - /url: https://www.instagram.com/quekes_/
+    - region "Lo que más nos preguntan" [ref=f2e282]:
+      - generic [ref=f2e283]:
+        - paragraph [ref=f2e284]: preguntas
+        - heading "Lo que más nos preguntan" [level=2] [ref=f2e285]
+        - generic [ref=f2e286]:
+          - group [ref=f2e287]:
+            - generic "¿Qué es un queke?" [ref=f2e288] [cursor=pointer]:
+              - text: ¿Qué es un queke?
+              - generic [aria-hidden] [ref=f2e289]: +
+          - group [ref=f2e290]:
+            - generic "¿Cómo pido?" [ref=f2e291] [cursor=pointer]:
+              - text: ¿Cómo pido?
+              - generic [aria-hidden] [ref=f2e292]: +
+          - group [ref=f2e293]:
+            - generic "¿Hacen domicilio?" [ref=f2e294] [cursor=pointer]:
+              - text: ¿Hacen domicilio?
+              - generic [aria-hidden] [ref=f2e295]: +
+          - group [ref=f2e296]:
+            - generic "¿Cómo puedo pagar?" [ref=f2e297] [cursor=pointer]:
+              - text: ¿Cómo puedo pagar?
+              - generic [aria-hidden] [ref=f2e298]: +
+          - group [ref=f2e299]:
+            - generic "¿Con cuánta anticipación agendo una sorpresa?" [ref=f2e300] [cursor=pointer]:
+              - text: ¿Con cuánta anticipación agendo una sorpresa?
+              - generic [aria-hidden] [ref=f2e301]: +
+          - group [ref=f2e302]:
+            - generic "¿Cuál es el horario?" [ref=f2e303] [cursor=pointer]:
+              - text: ¿Cuál es el horario?
+              - generic [aria-hidden] [ref=f2e304]: +
+  - contentinfo [ref=f2e305]:
+    - generic [ref=f2e306]:
+      - generic [ref=f2e307]:
+        - img "QUEKES" [ref=f2e308]
+        - paragraph [ref=f2e309]: Mini pancakes, fresas con crema, crepes y desayunos sorpresa en Popayán.
+        - paragraph [ref=f2e310]: Panquekes que despiertan sonrisas.
+      - list [ref=f2e311]:
+        - listitem [ref=f2e312]: "Cra. 9 #18 Norte-327, Popayán, Cauca"
+        - listitem [ref=f2e313]:
+          - link "WhatsApp +57 322 903 2759" [ref=f2e314] [cursor=pointer]:
+            - /url: https://wa.me/573229032759?text=Hola%2C%20QUEKES.%20Quiero%20hacer%20un%20pedido%3A%0A%0ANombre%3A%0A%C2%BFRecojo%20en%20el%20local%20o%20es%20domicilio%3F%0A%C2%BFPara%20cu%C3%A1ndo%3F
+        - listitem [ref=f2e315]:
+          - link "Instagram @quekes_" [ref=f2e316] [cursor=pointer]:
+            - /url: https://www.instagram.com/quekes_/
+        - listitem [ref=f2e317]: Horario [PENDIENTE]
+        - listitem [ref=f2e318]: Aviso de privacidad [PENDIENTE]
+        - listitem [ref=f2e319]: © 2026 QUEKES.
+  - button "Open Next.js Dev Tools" [ref=f2e325] [cursor=pointer]
+  - alert [ref=f2e329]

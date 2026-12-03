@@ -1,0 +1,4 @@
+[     273ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://api.whatsapp.com/data/manifest.json:1
+[     275ms] [ERROR] Manifest fetch from https://api.whatsapp.com/data/manifest.json failed, code 404 @ https://api.whatsapp.com/send/?phone=573229032759&text=Hola%2C+QUEKES.+Quiero+hacer+un+pedido%3A%0A%0ANombre%3A%0A%C2%BFRecojo+en+el+local+o+es+domicilio%3F%0A%C2%BFPara+cu%C3%A1ndo%3F&type=phone_number&app_absent=0:29
+[     625ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://api.whatsapp.com/data/manifest.json:1
+[     630ms] [ERROR] Manifest fetch from https://api.whatsapp.com/data/manifest.json failed, code 404 @ https://api.whatsapp.com/send/?phone=573229032759&text=Hola%2C+QUEKES.+Quiero+hacer+un+pedido%3A%0A%0ANombre%3A%0A%C2%BFRecojo+en+el+local+o+es+domicilio%3F%0A%C2%BFPara+cu%C3%A1ndo%3F&type=phone_number&app_absent=0:1

@@ -1,0 +1,399 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-fredoka);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* QUEKES — colores del logo y del local (ver MARCA-QUEKES.md) */
+  --durazno: #fbb273;
+  --crema: #fef5e7;
+  --naranja: #ee6a24;
+  --accion: #bb4610; /* naranja de acción: 4,86:1 con texto crema (pasa AA) */
+  --menta: #8cc2b4;
+  --coral: #e9a08a;
+  --chocolate: #3a2418;
+  --chocolate-suave: #6b4330;
+  --noche: #1e130d; /* fondo de cine: el chocolate de la marca, muy oscuro */
+  /* Pestañas de La carta en neumorfismo (2026-12-01): sombras en tonos crema y naranja, no grises. */
+  --neu-oscura: #e6d2b5;
+  --neu-clara: #ffffff;
+  --naranja-sombra: #c4531a;
+  --naranja-luz: #ff8a3d;
+  --accion-luz: #d9662f;
+  --accion-sombra: #8a330b;
+
+  --background: var(--crema); /* lienzo claro tipo galería (estilo Apple) */
+  --foreground: var(--chocolate);
+  --card: var(--crema);
+  --card-foreground: var(--chocolate);
+  --popover: var(--crema);
+  --popover-foreground: var(--chocolate);
+  --primary: var(--accion);
+  --primary-foreground: var(--crema);
+  --secondary: var(--crema);
+  --secondary-foreground: var(--chocolate);
+  --muted: #f7e6cf;
+  --muted-foreground: var(--chocolate-suave);
+  --accent: var(--menta);
+  --accent-foreground: var(--chocolate);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #ecd3b3;
+  --input: #ecd3b3;
+  --ring: var(--accion);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+    scroll-behavior: smooth;
+    scrollbar-color: var(--chocolate-suave) var(--crema);
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%; /* el iPhone no agranda las letras al girarlo */
+  }
+  /* Sin la espera de 300 ms del doble toque: el toque responde al instante. */
+  a,
+  button,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+  /* Mantener el dedo en un botón no selecciona su texto (los textos normales sí se pueden copiar). */
+  button,
+  [role="button"] {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  ::selection {
+    background: var(--menta);
+    color: var(--chocolate);
+  }
+  :focus-visible {
+    outline: 3px solid var(--accion);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Grano de película (textura fina) para las escenas oscuras. */
+.grano {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* Fondo vivo de la página: manchas de durazno, menta y coral muy desenfocadas, con grano encima.
+   Las secciones claras son semitransparentes (bg-crema/55, bg-muted/60) para que se vea a través. */
+.fondo-vivo {
+  background:
+    radial-gradient(38vmax 30vmax at 12% 18%, color-mix(in srgb, var(--durazno) 70%, transparent), transparent 70%),
+    radial-gradient(34vmax 28vmax at 88% 42%, color-mix(in srgb, var(--menta) 60%, transparent), transparent 70%),
+    radial-gradient(36vmax 30vmax at 30% 88%, color-mix(in srgb, var(--coral) 55%, transparent), transparent 70%),
+    var(--crema);
+  filter: blur(40px);
+  transform: scale(1.15); /* el desenfoque no deja bordes claros */
+}
+.fondo-vivo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.18;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* Ingredientes flotando en "¿Qué es un queke?": suben y bajan despacio. */
+@keyframes flotar {
+  from {
+    transform: translateY(-6px) rotate(-3deg);
+  }
+  to {
+    transform: translateY(6px) rotate(3deg);
+  }
+}
+
+/* Nieve navideña (components/nieve.tsx): cae de arriba abajo con una leve deriva y giro. */
+@keyframes caer {
+  from {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  to {
+    transform: translate3d(var(--deriva, 0px), 110svh, 0) rotate(300deg);
+  }
+}
+
+/* Con la ficha de la galería abierta, las barras fijas no tapan el botón de pedir (fuera de @layer para ganarle a "flex"). */
+html[data-ficha] #barra-pedido,
+html[data-ficha] #barra-superior {
+  display: none;
+}
+
+@theme inline {
+  --font-display: var(--font-bagel);
+  --font-mano: var(--font-caveat);
+  --font-maquina: var(--font-fredoka); /* etiquetas pequeñas: misma familia del texto (antes Courier) */
+  --color-durazno: var(--durazno);
+  --color-crema: var(--crema);
+  --color-naranja: var(--naranja);
+  --color-accion: var(--accion);
+  --color-menta: var(--menta);
+  --color-coral: var(--coral);
+  --color-chocolate: var(--chocolate);
+  --color-chocolate-suave: var(--chocolate-suave);
+  --color-noche: var(--noche);
+}
+/* Textos del tendedero de polaroids más grandes (el componente trae 13px, poco legible en el celular). */
+.pl-root .pl-title {
+  font-size: clamp(22px, 2.4cqw, 30px);
+}
+.pl-root .pl-sub {
+  font-size: 15px;
+  white-space: normal;
+}
+/* La barra crece hacia arriba: una descripción larga tapaba la polaroid. Máximo 3 líneas; la completa está en la ficha. */
+.pl-root .pl-cap > .pl-sub {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.pl-root .pl-note {
+  font-size: 17px;
+}
+
+/* "Los más pedidos": la polaroid del centro se revela como una foto instantánea (blanca y lechosa → color). */
+@keyframes revelar {
+  0% {
+    filter: brightness(1.6) saturate(0) contrast(0.5) blur(1.5px);
+  }
+  45% {
+    filter: brightness(1.25) saturate(0.45) contrast(0.8) blur(0.4px);
+  }
+  100% {
+    filter: none;
+  }
+}
+.revelar .pl-card[data-on="1"] .pl-shot img {
+  animation: revelar 1.6s cubic-bezier(0.3, 0.7, 0.2, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .revelar .pl-card .pl-shot img {
+    animation: none;
+  }
+}
+/* 03 · profundidad (2026-11-29): la polaroid del medio se inclina según --rx/--ry, que escribe secciones/03-mas-pedidos.tsx. */
+@media (prefers-reduced-motion: no-preference) {
+  .inclinable .pl-card[data-on="1"] .pl-print {
+    transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+    transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.5s ease;
+  }
+}
+
+/* ── Pulido de coherencia (2026-11-28) ── */
+/* Un solo tamaño para todos los títulos de sección. */
+.titulo-seccion {
+  font-family: var(--font-bagel);
+  font-size: clamp(2.5rem, 5.4vw, 4.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em; /* el texto grande se lee mejor un poco más junto (Apple) */
+}
+/* Sin palabras sueltas al final de títulos y párrafos. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+/* El tendedero habla con las letras de la marca: Bagel en el nombre, Caveat (la del mural) en el borde de la foto, Fredoka en lo demás. */
+.pl-root {
+  font-family: var(--font-fredoka);
+}
+.pl-root .pl-title {
+  font-family: var(--font-bagel);
+  font-weight: 400;
+}
+.pl-root .pl-note {
+  font-family: var(--font-caveat);
+  font-style: normal;
+  font-size: 21px;
+}
+/* Descripción y contador: del color de letra de cada tendedero (`ink`), para que se lean sobre oscuro (03) y sobre claro (carta). */
+.pl-root .pl-sub,
+.pl-root .pl-count {
+  font-family: var(--font-fredoka);
+  color: color-mix(in srgb, var(--pl-ink) 80%, transparent);
+}
+.pl-root .pl-count b {
+  color: var(--pl-ink);
+}
+
+/* Neumorfismo de las pestañas de La carta: inactivas en relieve sobre el crema, la activa naranja y hundida
+   (texto chocolate sobre #ee6a24 = 4,65:1). Al tocar una inactiva, se hunde. */
+.neu-tab {
+  box-shadow: 4px 4px 8px var(--neu-oscura), -4px -4px 8px var(--neu-clara);
+  transition: box-shadow 150ms ease-out;
+}
+.neu-tab:active:not([aria-selected="true"]) {
+  box-shadow: inset 3px 3px 6px var(--neu-oscura), inset -3px -3px 6px var(--neu-clara);
+}
+.neu-tab[aria-selected="true"] {
+  box-shadow: none;
+}
+.neu-activa {
+  background: var(--naranja);
+  box-shadow: inset 3px 3px 6px var(--naranja-sombra), inset -3px -3px 6px var(--naranja-luz);
+}
+
+/* "Relieve naranja" (2026-12-01): el botón principal de toda la página. El relieve va dentro del botón
+   (brillo arriba a la izquierda, sombra abajo a la derecha), así se ve igual sobre crema o sobre oscuro;
+   la sombra de afuera cambia según el fondo. Al tocarlo se hunde. Texto crema sobre #bb4610 = 4,86:1. */
+.neu-boton {
+  background: var(--accion);
+  color: var(--crema);
+  box-shadow: inset 2px 2px 4px var(--accion-luz), inset -2px -2px 4px var(--accion-sombra), 4px 4px 10px var(--neu-oscura), -4px -4px 10px var(--neu-clara);
+  transition: box-shadow 200ms ease-out, transform 200ms ease-out; /* al soltar vuelve suave */
+}
+[data-fondo="oscuro"] .neu-boton {
+  box-shadow: inset 2px 2px 4px var(--accion-luz), inset -2px -2px 4px var(--accion-sombra), 0 6px 16px rgb(0 0 0 / 0.45);
+}
+.neu-boton:active:not([aria-disabled="true"]) {
+  box-shadow: inset 3px 3px 6px var(--accion-sombra), inset -3px -3px 6px var(--accion-luz);
+  transform: scale(0.98);
+  transition-duration: 80ms; /* al tocar se hunde casi al instante (Apple: respuesta en el toque, no al soltar) */
+}
+@media (prefers-reduced-motion: reduce) {
+  .neu-boton { transition: none; }
+}
+
+/* Saltito del contador del pedido al agregar algo: confirma en el mismo instante (barras.tsx). */
+.salto {
+  display: inline-block;
+  animation: salto 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes salto {
+  from { transform: scale(1.4); }
+}
+
+/* Preferencias del sistema (Apple): sin transparencias, las barras son sólidas; con más contraste,
+   las pestañas neumórficas llevan un borde definido (su relieve solo no se distingue bien). */
+@media (prefers-reduced-transparency: reduce) {
+  #barra-superior:not([data-fondo="oscuro"]) {
+    background: var(--crema);
+    backdrop-filter: none;
+  }
+}
+@media (prefers-contrast: more) {
+  .neu-tab {
+    outline: 2px solid var(--chocolate);
+    outline-offset: -2px;
+  }
+  .neu-boton {
+    outline: 2px solid var(--chocolate);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .salto { animation: none; }
+}

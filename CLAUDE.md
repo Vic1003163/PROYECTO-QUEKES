@@ -1,12 +1,12 @@
 # QUEKES — reglas del proyecto
 
-Mapa de archivos: `MAPA.md`. Web de QUEKES (mini pancakes en bowl en Popayán): parte para clientes, carrito que envía el pedido por WhatsApp y panel del dueño. Stack: Next.js + Tailwind v4 + shadcn/ui + motion + Supabase (decidido el 2026-11-26; reemplaza "HTML puro"). El contexto está en `HANDOFF.md`, `PRODUCT.md` y `documentos/marca/MARCA-QUEKES.md`. Los prompts de imagen y video están en `imagenes-ia/PROMPTS-APIMART.md`.
+Mapa de archivos: `.docs/MAPA.md`. Web de QUEKES (mini pancakes en bowl en Popayán): parte para clientes, carrito que envía el pedido por WhatsApp y panel del dueño. Stack: Next.js + Tailwind v4 + shadcn/ui + motion + Supabase (decidido el 2026-11-26; reemplaza "HTML puro"). El contexto está en `.docs/HANDOFF.md`, `.docs/PRODUCT.md` y `.docs/marca/MARCA-QUEKES.md`. Los prompts de imagen y video están en `.docs/PROMPTS-APIMART.md`.
 
 ## Lo que NO se toca (lo decide el cliente)
-- Los colores del local y de la marca, tal como están en `documentos/marca/MARCA-QUEKES.md`.
+- Los colores del local y de la marca, tal como están en `.docs/marca/MARCA-QUEKES.md`.
 - El logo, el isotipo de la Q mordida y la mascota. Se usan tal cual: no se redibujan, no se recolorean y no se deforman.
 - El tagline del mural: "Panquekes que despiertan sonrisas."
-- Las recetas, los productos y los precios del catálogo. La fuente es la carta de OlaClick (`documentos/negocio/ANALISIS-QUEKES.md` §4 y `referencias/olaclick/`).
+- Las recetas, los productos y los precios del catálogo. La fuente es la carta de OlaClick (`.docs/negocio/ANALISIS-QUEKES.md` §4 y `referencias/olaclick/`).
 - Los datos del negocio que siguen sin confirmar: horarios, domicilio, pagos, reseñas e historia. No se rellenan nunca. Se marcan como `[PENDIENTE]` y se le preguntan al usuario.
 
 ## Lo que NO se inventa (imágenes, prompts y textos)
@@ -37,9 +37,9 @@ Mapa de archivos: `MAPA.md`. Web de QUEKES (mini pancakes en bowl en Popayán): 
 
 ## Cómo se construye la web
 - **El boceto aprobado (2026-11-26) manda:** secciones en este orden: inicio con video, qué es un queke, más pedidos, menú, sorpresas, local (con la ubicación dentro desde el 2026-11-30), reseñas, preguntas y footer. En el celular, una barra fija abajo con "Ver pedido → WhatsApp". Cualquier cambio de estructura se le pregunta antes al usuario.
-- **Material visual:** solo lo que está en `imagenes-ia/entregas/` (detalle en `HANDOFF.md`). V1-M en computador y V2 en celular en la portada; V3 (recorrido al local) solo en celular; todos sin audio y avanzando con el scroll.
-- **Animaciones:** las de `documentos/marca/MARCA-QUEKES.md` §2. El inicio usa solo el video. Máximo un efecto pesado por pantalla, y todo respeta "reducir movimiento". Los momentos "wow" vigentes (2026-11-30) son: portada, video de las mascotas que se vuelven líquido (fijo detrás de la 02 y la 03), lluvia de quekes y video del local (solo celular). La fresa que revienta se quitó. Están en `HANDOFF.md` §4b. No se agregan más sin preguntar.
+- **Material visual:** solo lo que está en `imagenes-ia/entregas/` (detalle en `.docs/HANDOFF.md`). V1-M en computador y V2 en celular en la portada; V3 (recorrido al local) solo en celular; todos sin audio y avanzando con el scroll.
+- **Animaciones:** las de `.docs/marca/MARCA-QUEKES.md` §2. El inicio usa solo el video. Máximo un efecto pesado por pantalla, y todo respeta "reducir movimiento". Los momentos "wow" vigentes (2026-11-30) son: portada, video de las mascotas que se vuelven líquido (fijo detrás de la 02 y la 03), lluvia de quekes y video del local (solo celular). La fresa que revienta se quitó. Están en `.docs/HANDOFF.md` §4b. No se agregan más sin preguntar.
 - **Estilo vigente (2026-11-28):** "galería Apple" con colores QUEKES. Solo 3 letras de la marca (Bagel, Fredoka, Caveat), títulos con `.titulo-seccion` y barrido `DiaTextReveal`, lo que acompaña al título entra con `components/entrada.tsx`, sin etiquetas pequeñas encima de los títulos, tarjetas de 28 px sin sombra. Los cambios de diseño se proponen primero y se hacen solo con aprobación. Desde el 2026-11-30 la composición sigue 5 reglas: asimetría activa, puntos de fuerza (tercios), aire hacia donde mira el sujeto, jerarquía 2/3 imagen y 1/3 texto, y centrado solo a propósito (el footer).
 - **Datos sin confirmar** (horario, domicilio, pagos, reseñas, historia): se muestran como `[PENDIENTE]` y nunca se inventan.
 - **Antes de escribir código:** se le muestra al usuario la estructura de carpetas y se le pregunta si se parte de `web-anterior/` o de cero. `web-anterior/` no se modifica.
-- **Al terminar cada parte:** se prueba en el navegador, en computador y en celular, y se actualizan `MAPA.md` y `HANDOFF.md`.
+- **Al terminar cada parte:** se prueba en el navegador, en computador y en celular, y se actualizan `.docs/MAPA.md` y `.docs/HANDOFF.md`.
